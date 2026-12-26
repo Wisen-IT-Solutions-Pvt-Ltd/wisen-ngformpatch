@@ -18,7 +18,7 @@
 
 ## Deferred
 
-- Field mapping by schema. Until then, map both documents yourself: [custom-format.ts](../examples/custom-format.ts)
+- Field mapping by schema. Until then, map both documents yourself: [custom-format.ts](https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-ngformpatch/blob/main/examples/custom-format.ts)
 - Merging of conflicts, and overlapping submissions
 - Signal Forms field state
 - `copy` operations

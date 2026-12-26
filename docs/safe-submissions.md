@@ -66,4 +66,4 @@ http.patch(url, submission.payload, {
 });
 ```
 
-See [customer-editor.ts](../examples/customer-editor.ts) for a complete component.
+See [customer-editor.ts](https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-ngformpatch/blob/main/examples/customer-editor.ts) for a complete component.
