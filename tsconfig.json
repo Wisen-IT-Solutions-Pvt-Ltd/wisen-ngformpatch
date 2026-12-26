@@ -1,0 +1,38 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "useUnknownInCatchVariables": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "importHelpers": true,
+    "paths": {
+      "wisen-ngformpatch": ["./projects/wisen-ngformpatch/src/public-api.ts"],
+      "wisen-ngformpatch/core": ["./projects/wisen-ngformpatch/core/public-api.ts"],
+      "wisen-ngformpatch/signals": ["./projects/wisen-ngformpatch/signals/public-api.ts"],
+      "wisen-ngformpatch/router": ["./projects/wisen-ngformpatch/router/public-api.ts"]
+    },
+    "types": ["node"]
+  },
+  "angularCompilerOptions": {
+    "strictTemplates": true,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true
+  },
+  "include": ["projects/wisen-ngformpatch/**/*.ts", "projects/playground/src/**/*.ts", "examples/**/*.ts", "tests/**/*.ts", "vitest.config.ts"],
+  "exclude": ["tests/signal-forms"]
+}

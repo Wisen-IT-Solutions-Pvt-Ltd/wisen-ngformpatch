@@ -1,0 +1,116 @@
+{
+  "measuredAt": "2026-12-26T06:53:30.571Z",
+  "unit": "median milliseconds per call",
+  "node": "v24.18.0",
+  "angular": "20.3.36",
+  "cpu": "Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz",
+  "forms": [
+    {
+      "form": "10 fields",
+      "trackForm": 0.0252,
+      "unchanged": 0.00592,
+      "patch": 0.00673,
+      "jsonPatch": 0.00885,
+      "mergePatch": 0.00668,
+      "bytes": {
+        "full": 187,
+        "partial": 16,
+        "jsonPatch": 49
+      }
+    },
+    {
+      "form": "100 fields",
+      "trackForm": 0.0579,
+      "unchanged": 0.0897,
+      "patch": 0.107,
+      "jsonPatch": 0.126,
+      "mergePatch": 0.114,
+      "bytes": {
+        "full": 2077,
+        "partial": 16,
+        "jsonPatch": 49
+      }
+    },
+    {
+      "form": "1,000 fields",
+      "trackForm": 0.623,
+      "unchanged": 1.59,
+      "patch": 1.89,
+      "jsonPatch": 1.95,
+      "mergePatch": 1.96,
+      "bytes": {
+        "full": 22777,
+        "partial": 16,
+        "jsonPatch": 49
+      }
+    },
+    {
+      "form": "5,000 fields",
+      "trackForm": 4.35,
+      "unchanged": 8.38,
+      "patch": 8.67,
+      "jsonPatch": 9.47,
+      "mergePatch": 8.09,
+      "bytes": {
+        "full": 122777,
+        "partial": 16,
+        "jsonPatch": 49
+      }
+    },
+    {
+      "form": "20 nested groups",
+      "trackForm": 0.0426,
+      "unchanged": 0.0391,
+      "patch": 0.0412,
+      "jsonPatch": 0.0398,
+      "mergePatch": 0.0435,
+      "bytes": {
+        "full": 452,
+        "partial": 7,
+        "jsonPatch": 40
+      }
+    },
+    {
+      "form": "array, 100 rows, keyed",
+      "trackForm": 0.197,
+      "unchanged": 0.308,
+      "patch": 0.396,
+      "jsonPatch": 0.326,
+      "mergePatch": 0.377,
+      "bytes": {
+        "full": 5516,
+        "partial": 5516,
+        "jsonPatch": 55
+      }
+    },
+    {
+      "form": "array, 1,000 rows, keyed",
+      "trackForm": 1.79,
+      "unchanged": 3.87,
+      "patch": 5.02,
+      "jsonPatch": 4.46,
+      "mergePatch": 5.05,
+      "bytes": {
+        "full": 58049,
+        "partial": 58049,
+        "jsonPatch": 56
+      }
+    }
+  ],
+  "more": {
+    "patch(), 500 of 1,000 fields changed": 2.03,
+    "jsonPatch(), 1,000 rows: 50 removed, 50 added, 20 moved": 5.04,
+    "jsonPatch(), 1,000 rows reversed": 5.26,
+    "commit(), 1,000 fields": 2.36,
+    "setValue(), 100 fields, no tracker": 0.0364,
+    "setValue(), 100 fields, tracker subscribed": 0.0318,
+    "setValue(), 100 fields, changesSignal read each time": 0.198,
+    "pure createPartialPatch(), 1,000 objects": 4.13,
+    "pure createJsonPatch() by index, 1,000 objects": 3.4,
+    "pure createMergePatch(), 1,000 objects": 4.05
+  },
+  "memory": {
+    "KB per tracker of 1,000 fields": 11.9,
+    "KB growth after 2,000 prepare/accept cycles": 105
+  }
+}

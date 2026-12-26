@@ -1,0 +1,53 @@
+{
+  "name": "wisen-ngformpatch",
+  "version": "0.1.0",
+  "description": "Send only what changed. Compares Angular forms with an independent baseline and generates partial JSON, RFC 6902 JSON Patch and RFC 7396 JSON Merge Patch payloads, with safe submissions, nested forms and FormArray support.",
+  "license": "MIT",
+  "author": "Wisen IT Solutions, Chennai, India",
+  "homepage": "https://www.javascripttrainingcourses.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-ngformpatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-ngformpatch/issues"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "angular",
+    "angular-forms",
+    "reactive-forms",
+    "signal-forms",
+    "form-patch",
+    "form-diff",
+    "json-patch",
+    "json-merge-patch",
+    "partial-update",
+    "dirty-fields",
+    "changed-fields",
+    "form-tracker",
+    "form-array",
+    "unsaved-changes",
+    "rest-api",
+    "http-patch",
+    "typescript",
+    "wisen"
+  ],
+  "peerDependencies": {
+    "@angular/core": ">=20.0.0 <23.0.0",
+    "@angular/forms": ">=20.0.0 <23.0.0",
+    "@angular/router": ">=20.0.0 <23.0.0",
+    "rxjs": "^7.4.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependenciesMeta": {
+    "@angular/router": {
+      "optional": true
+    }
+  }
+}
